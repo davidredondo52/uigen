@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "bash": [
+      "npm run dev",
+      "npm run build",
+      "npm run test",
+      "npm run setup",
+      "npm run db:reset",
+      "npm install",
+      "git *"
+    ],
+    "allow": [
+      "Bash(npm audit *)",
+      "mcp__playwright__*"
+    ]
+  },
+  "env": {},
+  "enableAllProjectMcpServers": true,
+  "hooks": {
+    "onBeforeRun": "echo 'Starting task...'",
+    "onAfterRun": "echo 'Task completed!'"
+  }
+}
